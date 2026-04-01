@@ -11,7 +11,7 @@ const routes = [
   {
     path: '/show_data',
     name: 'show_data', 
-    component: () => import( '../views/Show_date.vue')
+    component: () => import( '../views/Show_data.vue')
   }
 ]
 
